@@ -1,0 +1,19 @@
+{
+  "name": "inbox-assistant",
+  "private": true,
+  "type": "module",
+  "description": "Drafts replies to new Gmail messages and sends them after approval in Slack",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.8",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
